@@ -63,6 +63,13 @@ export default function Services() {
             <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
           </Link>
           <Link
+            to="/water-damage-canberra"
+            className="group inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg"
+          >
+            Water damage cleanup
+            <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
+          </Link>
+          <Link
             to="/residential"
             className="group inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg"
           >

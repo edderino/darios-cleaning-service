@@ -3,6 +3,9 @@
   "rewrites": [
     { "source": "/residential", "destination": "/residential.html" },
     { "source": "/commercial", "destination": "/commercial.html" },
-    { "source": "/carpet-cleaning-canberra", "destination": "/carpet-cleaning-canberra.html" }
+    { "source": "/carpet-cleaning-canberra", "destination": "/carpet-cleaning-canberra.html" },
+    { "source": "/upholstery-cleaning-canberra", "destination": "/upholstery-cleaning-canberra.html" },
+    { "source": "/water-damage-canberra", "destination": "/water-damage-canberra.html" },
+    { "source": "/house-cleaning-canberra", "destination": "/house-cleaning-canberra.html" }
   ]
 }

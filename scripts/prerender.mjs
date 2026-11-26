@@ -19,6 +19,9 @@ const ROUTES = [
   { url: '/residential', file: 'residential.html' },
   { url: '/commercial', file: 'commercial.html' },
   { url: '/carpet-cleaning-canberra', file: 'carpet-cleaning-canberra.html' },
+  { url: '/upholstery-cleaning-canberra', file: 'upholstery-cleaning-canberra.html' },
+  { url: '/water-damage-canberra', file: 'water-damage-canberra.html' },
+  { url: '/house-cleaning-canberra', file: 'house-cleaning-canberra.html' },
   { url: '/__not-found__', file: '404.html' },
 ]
 

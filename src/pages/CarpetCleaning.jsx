@@ -82,7 +82,7 @@ export default function CarpetCleaning() {
           <Reveal className="md:col-span-7">
             <Eyebrow>Carpet &amp; upholstery cleaning</Eyebrow>
             <h1 className="mt-4 max-w-2xl text-[clamp(2.2rem,5vw,3.6rem)] font-semibold leading-[1.02] tracking-tighter">
-              Carpet cleaning in Canberra since 1993.
+              Carpet steam cleaning in Canberra since 1993.
             </h1>
             <p className="mt-5 max-w-[560px] text-lg leading-relaxed text-muted">
               Steam cleaning with deep extraction for stained, marked and tired
@@ -130,6 +130,13 @@ export default function CarpetCleaning() {
               </div>
             ))}
           </div>
+          <Link
+            to="/upholstery-cleaning-canberra"
+            className="group mt-8 inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg"
+          >
+            More on upholstery and lounge cleaning
+            <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
+          </Link>
         </div>
       </section>
 

@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import Reveal from './Reveal'
 import ServiceImage from './ServiceImage'
 import { Arrow } from './Icons'
+import { Link } from 'react-router-dom'
 import { TEAM } from '../data'
 
 // Numbered editorial row: big muted index, large service name, one strong
@@ -21,6 +22,8 @@ export default function ServiceRow({
   image,
   imageAlt,
   imagePosition,
+  href,
+  linkLabel,
   delay = 0,
 }) {
   const [open, setOpen] = useState(false)
@@ -45,6 +48,15 @@ export default function ServiceRow({
             </div>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-muted">{sentence}</p>
             {who && <p className="mt-2 max-w-xl text-sm text-faint">{who}</p>}
+            {href && (
+              <Link
+                to={href}
+                className="group mt-5 mr-6 inline-flex items-center gap-1.5 text-sm text-fg underline-offset-4 transition-colors hover:text-accent"
+              >
+                {linkLabel}
+                <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
+              </Link>
+            )}
 
             {details && (
               <>

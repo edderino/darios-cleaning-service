@@ -21,6 +21,18 @@ export default function Footer() {
               Carpet cleaning
             </Link>
             <span className="text-faint">·</span>
+            <Link to="/upholstery-cleaning-canberra" className="transition-colors hover:text-fg">
+              Upholstery
+            </Link>
+            <span className="text-faint">·</span>
+            <Link to="/water-damage-canberra" className="transition-colors hover:text-fg">
+              Water damage
+            </Link>
+            <span className="text-faint">·</span>
+            <Link to="/house-cleaning-canberra" className="transition-colors hover:text-fg">
+              House cleaning
+            </Link>
+            <span className="text-faint">·</span>
             <Link to="/residential" className="transition-colors hover:text-fg">
               Residential
             </Link>

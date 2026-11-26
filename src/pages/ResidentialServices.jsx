@@ -97,6 +97,8 @@ export default function ResidentialServices() {
               image={s.image}
               imageAlt={s.imageAlt}
               imagePosition={s.imagePosition}
+              href={s.href}
+              linkLabel={s.linkLabel}
               delay={i * 0.05}
             />
           ))}

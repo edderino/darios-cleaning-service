@@ -157,6 +157,8 @@ export const RESIDENTIAL_SERVICES = [
     details:
       'Covers kitchens, bathrooms and general household surfaces, including oven cleaning, as a regular or one-off clean.',
     team: 'melissa',
+    href: '/house-cleaning-canberra',
+    linkLabel: 'More on house cleaning',
     image: residentialGeneralCleaning,
     imageAlt: 'Clean residential kitchen and timber floor after a general house clean',
   },
@@ -169,6 +171,8 @@ export const RESIDENTIAL_SERVICES = [
     details:
       'Also covers rugs, lounges, mattresses, recliners, armchairs, dining chairs, ottomans, hallways and stairs.',
     team: 'dario',
+    href: '/upholstery-cleaning-canberra',
+    linkLabel: 'More on upholstery cleaning',
     image: residentialCarpetCleaning,
     imageAlt: 'Freshly cleaned living room carpet showing visible extraction lines',
   },
@@ -230,6 +234,8 @@ export const RESIDENTIAL_SERVICES = [
     who: 'For flooded carpets, burst pipes and water-affected floors.',
     details: 'For flooded carpets, burst pipes and water-affected flooring.',
     team: 'dario',
+    href: '/water-damage-canberra',
+    linkLabel: 'More on water damage',
     // No authentic water-damage/extraction photo available — left without
     // an image rather than mislabelling an ordinary carpet-cleaning shot.
   },
@@ -344,6 +350,10 @@ export const CARPET = {
     {
       q: 'Do you steam clean carpets?',
       a: 'Yes. Dario steam cleans carpets, with deep extraction pulling the dirty water and grime back out of the fibres. That is what lifts stains, traffic marks and odour rather than just wetting the surface.',
+    },
+    {
+      q: 'Can you clean really dirty carpets?',
+      a: "Yes. Steam cleaning with deep extraction is made for stained, marked and tired carpet. If you're not sure about yours, call Dario on 0417 476 017 and describe it.",
     },
     {
       q: 'How long does carpet take to dry?',
