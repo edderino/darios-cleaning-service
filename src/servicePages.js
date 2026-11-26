@@ -1,7 +1,8 @@
 // Standalone service pages added from Search Console gaps (26 Nov 2026):
 // upholstery, water damage and general house cleaning. Rendered by
 // src/pages/ServicePage.jsx. Copy approved by the owner. Never add drying
-// times, prices, insurance work or after-hours call-outs unless Dario confirms them.
+// times, prices or after-hours call-outs unless Dario confirms them. Insurance work: owner
+// confirmed no (26 Nov 2026), so never mention it.
 import couchBefore from './assets/photos/couch-before.webp'
 import couchAfter from './assets/photos/couch-after.webp'
 import van from './assets/photos/van.webp'
@@ -111,12 +112,12 @@ export const HOUSE = {
   team: 'melissa',
   serviceType: 'House cleaning',
   name: 'House Cleaning Canberra',
-  title: "House Cleaning Canberra | Regular & One-Off Cleans | Dario's Cleaning",
+  title: "House Cleaning Canberra | Regular & End-of-Lease Cleans | Dario's Cleaning",
   description:
-    'Regular and one-off house cleaning across Canberra and Queanbeyan, run by Melissa and her team. Kitchens, bathrooms, oven cleaning and more. Call Melissa on 0410 579 725.',
+    'Regular, one-off and end-of-lease house cleaning across Canberra and Queanbeyan, run by Melissa and her team. Kitchens, bathrooms, ovens and more. Call Melissa on 0410 579 725.',
   eyebrow: 'House cleaning',
   h1: 'House cleaning in Canberra',
-  lede: "Melissa and her team handle the regular cleaning side of Dario's Cleaning. That means kitchens, bathrooms, ovens and the rest of the house, on a regular schedule or as a one-off.",
+  lede: "Melissa and her team handle the regular cleaning side of Dario's Cleaning. That means kitchens, bathrooms, ovens and the rest of the house, on a regular schedule, as a one-off or for the end of a lease.",
   heroImage: generalCleaning,
   heroAlt: 'Clean residential kitchen and timber floor after a general house clean',
   coversTitle: "What's included.",
@@ -125,8 +126,8 @@ export const HOUSE = {
     { title: 'Bathrooms', line: 'Showers, baths, toilets, basins and mirrors.' },
     { title: 'Oven cleaning', line: 'Ovens cleaned inside and out.' },
     { title: 'General household surfaces', line: 'Dusting, floors and the rest of the house.' },
-    { title: 'Regular cleans', line: 'A set schedule that suits you.' },
-    { title: 'One-off cleans', line: 'A single clean when you need one.' },
+    { title: 'Regular or one-off cleans', line: 'A set schedule that suits you, or a single clean when you need one.' },
+    { title: 'End-of-lease cleans', line: 'A full clean of the house before you hand back the keys.' },
   ],
   slider: {
     label: 'Oven clean',
@@ -144,6 +145,7 @@ export const HOUSE = {
   faqTitle: 'House cleaning questions, answered.',
   faqs: [
     { q: 'Do you do regular cleans?', a: 'Yes. Melissa and her team can clean on a regular schedule or just once.' },
+    { q: 'Do you do end-of-lease cleans?', a: 'Yes. Melissa and her team do end-of-lease house cleans, and Dario can do the carpets at the same time.' },
     { q: 'Do you clean ovens?', a: 'Yes. Oven cleaning is part of the general clean.' },
     { q: 'Can I book a carpet clean at the same time?', a: 'Yes. Mention it to Melissa and Dario will look after the carpet.' },
   ],

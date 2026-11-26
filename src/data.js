@@ -153,7 +153,7 @@ export const RESIDENTIAL_SERVICES = [
     title: 'General Cleaning',
     sentence:
       'Regular and one-off house cleaning, run by Melissa and her team, separate from Dario’s specialist work below.',
-    who: 'For homes, rentals and regular household cleans.',
+    who: 'For homes, rentals, regular household cleans and end-of-lease cleans.',
     details:
       'Covers kitchens, bathrooms and general household surfaces, including oven cleaning, as a regular or one-off clean.',
     team: 'melissa',
