@@ -12,7 +12,7 @@ export default function CommercialServices() {
       <title>Commercial Cleaning Canberra | Offices, Retail & Strata | Dario's</title>
       <meta
         name="description"
-        content="Commercial pressure, tile & grout and window cleaning for offices, retail, education and strata properties across Canberra and surrounds. Scheduled around your business hours."
+        content="Commercial pressure, tile & grout and window cleaning for offices, retail, schools and strata across Canberra, scheduled around your business hours."
       />
       <meta name="robots" content="index, follow" />
       <link rel="canonical" href="https://www.darioscleaning.com.au/commercial" />
@@ -23,7 +23,7 @@ export default function CommercialServices() {
       <meta property="og:title" content="Commercial Cleaning Canberra | Offices, Retail & Strata | Dario's" />
       <meta
         property="og:description"
-        content="Commercial pressure, tile & grout and window cleaning for offices, retail, education and strata properties across Canberra and surrounds. Scheduled around your business hours."
+        content="Commercial pressure, tile & grout and window cleaning for offices, retail, schools and strata across Canberra, scheduled around your business hours."
       />
       <meta property="og:image" content="https://www.darioscleaning.com.au/social-share.webp" />
 
@@ -31,7 +31,7 @@ export default function CommercialServices() {
       <meta name="twitter:title" content="Commercial Cleaning Canberra | Offices, Retail & Strata | Dario's" />
       <meta
         name="twitter:description"
-        content="Commercial pressure, tile & grout and window cleaning for offices, retail, education and strata properties across Canberra and surrounds. Scheduled around your business hours."
+        content="Commercial pressure, tile & grout and window cleaning for offices, retail, schools and strata across Canberra, scheduled around your business hours."
       />
       <meta name="twitter:image" content="https://www.darioscleaning.com.au/social-share.webp" />
 

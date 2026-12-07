@@ -59,7 +59,14 @@ export default function Services() {
             to="/carpet-cleaning-canberra"
             className="group inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg"
           >
-            Carpet &amp; upholstery cleaning
+            Carpet cleaning
+            <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
+          </Link>
+          <Link
+            to="/upholstery-cleaning-canberra"
+            className="group inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg"
+          >
+            Couch &amp; upholstery cleaning
             <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
           </Link>
           <Link
@@ -91,6 +98,13 @@ export default function Services() {
             <p className="mt-2 max-w-md text-[15px] leading-relaxed text-muted">
               General cleaning for homes and businesses is run separately by {TEAM.melissa.name}.
             </p>
+            <Link
+              to="/house-cleaning-canberra"
+              className="group mt-3 inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg"
+            >
+              Regular and end-of-lease house cleaning
+              <Arrow width={14} height={14} className="transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </div>
           <a href={`tel:${TEAM.melissa.phoneRaw}`} className="btn-outline shrink-0 text-[15px]">
             <Phone width={17} height={17} />

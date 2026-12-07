@@ -17,7 +17,7 @@ import couchAfter from '../assets/photos/couch-after.webp'
 const URL = 'https://www.darioscleaning.com.au/carpet-cleaning-canberra'
 const TITLE = "Carpet Cleaning Canberra | Steam Cleaning Since 1993 | Dario's"
 const DESC =
-  'Carpet, rug and upholstery steam cleaning across Canberra and Queanbeyan since 1993. Deep extraction for stains, traffic marks and odour, plus end-of-lease and commercial carpet. Call Dario on 0417 476 017.'
+  'Carpet, rug and upholstery steam cleaning across Canberra and Queanbeyan since 1993, for stains, traffic marks and odour. Call Dario on 0417 476 017.'
 
 const carpetReviews = REVIEWS.filter((r) => /carpet/i.test(r.service))
 
